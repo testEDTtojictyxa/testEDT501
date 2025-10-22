@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="eac0de21-39c7-4e9a-be70-7f76c658969c">
+  <producedTypes>
+    <objectType typeId="757cd666-cfe3-4af0-8c05-ac76ebb01bd5" valueTypeId="513f7280-f7df-430e-b150-b0d3ff9b56d1"/>
+    <refType typeId="49e6560d-ca4f-4981-9ea6-bacaeacf88ed" valueTypeId="5ef72a29-ec78-4a91-accf-f87571775c4e"/>
+    <selectionType typeId="ec367b38-efd6-4a67-bbed-98acb77ae93c" valueTypeId="fed0ab37-3486-41b5-845c-2b8c5f5b8c04"/>
+    <listType typeId="42561457-b451-4216-b61d-8a4750714738" valueTypeId="9ea33b7c-b7a4-46c2-8423-35eea50927b7"/>
+    <managerType typeId="413da5e7-c461-4ac0-9b22-4796a935c57c" valueTypeId="f8fb761e-c2e7-4f95-970d-e0fb0e825bd0"/>
+  </producedTypes>
+  <name>Номенклатура</name>
+  <synonym>
+    <key>en</key>
+    <value>Номенклатура</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.Номенклатура.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.Номенклатура.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:Catalog>
