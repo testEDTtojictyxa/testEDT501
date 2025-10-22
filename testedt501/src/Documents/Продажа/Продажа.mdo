@@ -23,6 +23,7 @@
   <numberAllowedLength>Variable</numberAllowedLength>
   <checkUnique>true</checkUnique>
   <autonumbering>true</autonumbering>
+  <defaultObjectForm>Document.Продажа.Form.DocumentForm</defaultObjectForm>
   <postInPrivilegedMode>true</postInPrivilegedMode>
   <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
   <attributes uuid="12f1e4f2-c379-4178-8dbc-22b6e07d98e0">
@@ -45,6 +46,15 @@
     <fullTextSearch>Use</fullTextSearch>
     <dataHistory>Use</dataHistory>
   </attributes>
+  <forms uuid="c3505eeb-e8bb-4d7a-9d30-5235e68105c9">
+    <name>DocumentForm</name>
+    <synonym>
+      <key>en</key>
+      <value>Document form</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
   <tabularSections uuid="f16e267a-2570-4f6f-8bde-76882b1ae96b">
     <producedTypes>
       <objectType typeId="1980bfb3-ca8e-49df-ace2-091b37aac98b" valueTypeId="d45f9a18-d7f3-4b86-a745-91e3b81a5602"/>
